@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ловец шаров</title>
+    <link rel="stylesheet" href="style_1.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <h1>🎯 Ловец шаров</h1>
+        <div class="stats">
+            <div class="stat-item">Очки: <span id="score">0</span></div>
+            <div class="stat-item">Жизни: <span id="lives">3</span></div>
+            <div class="stat-item">Уровень: <span id="level">1</span></div>
+        </div>
+
+        <canvas id="gameCanvas" width="600" height="400"></canvas>
+
+        <div class="controls">
+            <button onclick="game.start()">Старт</button>
+            <button onclick="game.pause()">Пауза</button>
+            <button onclick="game.reset()">Новая игра</button>
+        </div>
+
+        <p>Двигайте мышкой для того, чтобы ловить шары. Избегайте красные шары.</p>
+    </div>
+
+    <script src="script_1.js"></script>
+</body>
+
+</html>
